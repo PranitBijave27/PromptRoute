@@ -2,7 +2,7 @@
 
 PromptRoute is an experimental gateway for choosing an LLM based on what a user asks. A short definition, a C++ implementation and a proof can all mention binary search, yet require different capabilities. This project starts by predicting the **task** and **difficulty** of a prompt.
 
-**Step 4 — Routing preview.** Send a prompt to Express to see which Gemini model the gateway would choose, why, and how much the request might cost. The trained classifier runs locally on CPU after a one-time encoder download. No provider key is required. Text generation is planned for Step 5.
+**Step 5 — Experimental learned selector.** [Try local selection and generation](#learned-local-model-selection) with two small language models. The earlier preview works independently. Send a prompt to Express to see which Gemini model the gateway would choose, why, and how much the request might cost. The trained classifier runs locally on CPU after a one-time encoder download. No provider key is required. The HTTP endpoints only preview choices. The optional CLI can generate a short answer locally.
 
 ## Try a prompt
 
@@ -60,6 +60,57 @@ Invoke-RestMethod -Method Post -Uri http://127.0.0.1:3000/api/v1/classify -Conte
 | Find a counterexample to the greedy strategy and prove it is minimal. | reasoning | advanced |
 
 These examples were run through both services. See the held-out results below for performance across the evaluation set.
+
+## Learned local model selection
+
+The experimental selector chooses between **SmolLM2-135M-Instruct** and **Qwen2.5-0.5B-Instruct** directly from a MiniLM prompt embedding. It has no keyword overrides or task-to-tier table. The original Gemini tier preview stays available separately.
+
+With both services running, try a preview in PowerShell.
+
+```powershell
+$body = @{ prompt = "What is the capital of France?" } | ConvertTo-Json
+Invoke-RestMethod -Method Post -Uri http://127.0.0.1:3000/api/v1/route/learned -ContentType "application/json" -Body $body
+```
+
+The response contains `model`, `source` and `preview`. The gateway accepts a single short question of up to 500 characters. It reports selector errors explicitly. No Gemini credentials or local generative model downloads are needed for this endpoint.
+
+### Generate an answer locally
+
+These optional commands use the Python environment from setup. The llama.cpp package may require CMake and a C++ compiler. On Windows the compiler can be installed through Visual Studio Build Tools.
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -r ml/selection/requirements-local.txt
+.\.venv\Scripts\python.exe -m ml.selection.router "What is the capital of France?" --answer
+```
+
+Omit `--answer` for a CLI preview. With this flag the CLI downloads only the selected GGUF on first use, verifies its SHA-256 digest and runs it on CPU. The question stays local. Both files together total about 597 MB. See the [pinned sources and checksums](ml/selection/collect.py) for [SmolLM2](https://huggingface.co/bartowski/SmolLM2-135M-Instruct-GGUF) and [Qwen2.5](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF). Generation stops after 16 tokens or a newline. This setup is for short answers and can truncate explanations.
+
+### What the experiment found
+
+Both models answered the same [96 questions](ml/selection/questions.jsonl) on CPU, covering facts, math, technical knowledge and language. Six questions per category were set aside before collection. The [192 responses](ml/selection/responses.jsonl) include single-run generation times and AI-reviewed correctness labels. No human review has been performed.
+
+| Policy | Reviewed correct out of 24 | Normalized exact matches | SmolLM / Qwen selections |
+| --- | ---: | ---: | ---: |
+| Always SmolLM | 8 | 0 | 24 / 0 |
+| Always Qwen | 18 | 18 | 0 / 24 |
+| Learned selector | 16 | 16 | 2 / 22 |
+
+**Always choosing Qwen won this comparison.** On these questions, every answer that SmolLM got right was also answered correctly by Qwen. Even a perfect selector could score only 18. This leaves no room for a quality improvement on this set. The learned selector remains opt-in.
+
+Exact matching penalized correct sentences that included extra words. After inspecting that failure, I added a second scoring pass that accepted a clearly stated correct answer inside a sentence, including harmless units and wording variations. Wrong, contradictory or missing answers failed. The rubric was revised after viewing outputs, so these results are exploratory. A fresh blind evaluation should use a fixed rubric and more varied prompts, including coding tasks with executable checks.
+
+### Reproduce the experiment
+
+Run from the repository root with the project Python environment active.
+
+```bash
+python -m ml.selection.train
+python -m unittest ml.test_classifier ml.test_selection
+```
+
+The trainer uses the saved responses and encoder, so retraining needs no LLM calls. Ridge regression fits a preference from 72 training prompts. Correctness wins first. When both models are correct, a time below 90% of the other's time wins. Otherwise the training target is neutral. Positive predictions choose Qwen, all others choose SmolLM. Only the prompt embedding is available at inference. The [evaluation report](ml/selection/evaluation.json) replays recorded answers and generation times. Timings exclude model loading and selector overhead and vary by machine.
+
+To collect new answers with both GGUF models, install the optional runtime and run `python -m ml.selection.collect`. It writes `ml/artifacts/unreviewed.jsonl`. Review each answer against its question, add a binary `correct` field, and retain a separate copy of the original observations before replacing the training input. Do not transfer old grades to regenerated answers.
 
 ## Preview a model choice
 
@@ -134,15 +185,18 @@ The benchmark uses the dataset's annotated task and difficulty to look up the ta
 
 | 32 test prompts, policy preview-v1 | Exact tier | Below target | Above target | Estimated total | Local decision p95 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Rules only | 12 | 18 | 2 | $0.05260 | 0.029 ms |
-| Classifier + rules | 23 | 3 | 6 | $0.08389 | 11.62 ms |
+| Rules only | 12 | 18 | 2 | $0.05260 | 0.017 ms |
+| Predictions only | 26 | 1 | 5 | $0.09744 | 16.50 ms |
+| Classifier + rules | 23 | 3 | 6 | $0.08389 | 16.51 ms |
+
+Predictions alone applied the original task-to-tier table to the two predicted labels, skipping score thresholds and keyword overrides. This is separate from the local answer-based selector above. Both ML policies reuse one inference per prompt for this comparison.
 
 The assisted policy chose a lower tier than intended 15 fewer times. Its estimated total was about 59% higher. It used the classifier directly on 17 prompts and fell back on 15. The sample covers only 16 paired intents. Timing is from one local run after warm-up. The assisted time includes the HTTP call to Python. Neither time includes text generation.
 
-Provider quality, latency and charges are reported as `null` until measurements exist. To compare recorded provider responses, run `npm run benchmark -- test path/to/observations.jsonl`. Supply one JSON object per prompt ID and selected model with fields `id`, `model`, `quality` (0–1 under a consistent rubric), `latencyMs` and `billedUsd`. Include both choices when the policies differ. The script rejects duplicates and missing pairs. Keep private evaluation files outside the repository.
+Provider quality, latency and charges are reported as `null` until measurements exist. To compare recorded provider responses, run `npm run benchmark -- test path/to/observations.jsonl`. Supply one JSON object per prompt ID and selected model with fields `id`, `model`, `quality` (0–1 under a consistent rubric), `latencyMs` and `billedUsd`. Include every model selected by any of the three policies. The script rejects duplicates and missing pairs. Keep private evaluation files outside the repository.
 
 
-## Request flow
+## Classifier and hybrid preview flow
 
 ```mermaid
 flowchart TD
@@ -242,6 +296,6 @@ When expanding the data, add two phrasings per new intent with unique prompt IDs
 
 ## Roadmap
 
-- **Step 5 — Generation.** Add a mock adapter first, then live model adapters and a chat endpoint with bounded retries, fallback and usage accounting.
+- **Next — Evaluate and integrate.** Expand independent coding and reasoning evaluations with complementary local models. Add a mock adapter first, then live model adapters and a chat endpoint with bounded retries, fallback and usage accounting.
 - **Gateway controls.** Add project keys, PostgreSQL request records, Redis rate limits, exact caching and duplicate request coalescing. Restrict semantic reuse to approved public FAQs.
 - **Evaluation and deployment.** Build a dashboard for routing decisions and cost, benchmark cold and warm requests, then package and deploy a limited demo.
