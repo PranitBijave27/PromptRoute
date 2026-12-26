@@ -1,7 +1,9 @@
 import express, { type ErrorRequestHandler } from 'express'
 import { classify } from './classifier.ts'
+import { routingApi } from './router/routes.ts'
+import { enabledModels } from './router/registry.ts'
 
-export function createApp(send: typeof fetch = fetch) {
+export function createApp(send: typeof fetch = fetch, pool = enabledModels(process.env.DISABLED_MODELS)) {
   const app = express()
   app.disable('x-powered-by')
   app.use(express.json({ limit: '16kb' }))
@@ -11,6 +13,7 @@ export function createApp(send: typeof fetch = fetch) {
   })
 
   app.post('/api/v1/classify', classify(send))
+  app.use('/api/v1', routingApi(send, pool))
 
   app.use((_req, res) => {
     res.status(404).json({ error: 'NOT_FOUND' })
