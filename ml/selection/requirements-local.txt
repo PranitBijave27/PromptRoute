@@ -1,0 +1,2 @@
+# Optional. Only needed to regenerate responses or run the CLI with --answer.
+llama-cpp-python==0.3.16

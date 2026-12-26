@@ -1,0 +1,192 @@
+{"id": "facts-1", "model": "smol", "answer": "The capital of Japan is Tokyo.", "latencyMs": 101.677, "correct": 1}
+{"id": "facts-2", "model": "smol", "answer": "The planet that is called the red planet is Mars.", "latencyMs": 192.837, "correct": 1}
+{"id": "facts-3", "model": "smol", "answer": "The largest ocean on Earth is the Pacific Ocean, which is approximately 31", "latencyMs": 201.962, "correct": 1}
+{"id": "facts-4", "model": "smol", "answer": "Plants absorb oxygen through a process called photosynthesis, which is the process by which plants", "latencyMs": 307.231, "correct": 0}
+{"id": "facts-5", "model": "smol", "answer": "One byte is a 8-bit unit.", "latencyMs": 120.382, "correct": 1}
+{"id": "facts-6", "model": "smol", "answer": "The chemical symbol for gold is Au.", "latencyMs": 89.494, "correct": 1}
+{"id": "facts-7", "model": "smol", "answer": "The language spoken in Brazil is Portuguese.", "latencyMs": 95.57, "correct": 1}
+{"id": "facts-8", "model": "smol", "answer": "Kenya is a continent.", "latencyMs": 86.32, "correct": 0}
+{"id": "facts-9", "model": "smol", "answer": "The Earth's natural satellite is called Earth.", "latencyMs": 99.018, "correct": 0}
+{"id": "facts-10", "model": "smol", "answer": "Hamlet is the play written by William Shakespeare.", "latencyMs": 116.23, "correct": 1}
+{"id": "facts-11", "model": "smol", "answer": "The first month of the year is January.", "latencyMs": 110.062, "correct": 1}
+{"id": "facts-12", "model": "smol", "answer": "The square root symbol is called the radical symbol.", "latencyMs": 131.639, "correct": 1}
+{"id": "facts-13", "model": "smol", "answer": "A hexagon has 6 sides.", "latencyMs": 99.511, "correct": 1}
+{"id": "facts-14", "model": "smol", "answer": "In India, the currency is called the Indian Rupee. It is a widely", "latencyMs": 163.737, "correct": 1}
+{"id": "facts-15", "model": "smol", "answer": "The instrument that measures temperature is the thermometer.", "latencyMs": 106.387, "correct": 1}
+{"id": "facts-16", "model": "smol", "answer": "The closest planet to the Sun is Jupiter, which is approximately 5.2", "latencyMs": 147.198, "correct": 0}
+{"id": "facts-17", "model": "smol", "answer": "At standard atmospheric pressure, the freezing point of pure water is 0\u00b0C", "latencyMs": 207.878, "correct": 1}
+{"id": "facts-18", "model": "smol", "answer": "The capital of Canada is Ottawa.", "latencyMs": 85.002, "correct": 1}
+{"id": "facts-19", "model": "smol", "answer": "The heart is the organ that pumps blood through the body.", "latencyMs": 130.955, "correct": 1}
+{"id": "facts-20", "model": "smol", "answer": "The chemical formula of water is H2O.", "latencyMs": 120.898, "correct": 1}
+{"id": "facts-21", "model": "smol", "answer": "The tallest mountain above sea level is Mount Everest, which stands at an altitude of", "latencyMs": 148.953, "correct": 1}
+{"id": "facts-22", "model": "smol", "answer": "A leap year is a year that is exactly divisible by 4. This means", "latencyMs": 231.083, "correct": 0}
+{"id": "facts-23", "model": "smol", "answer": "The majority of Earth's atmosphere is composed of gases, including oxygen, nitrogen,", "latencyMs": 201.199, "correct": 0}
+{"id": "facts-24", "model": "smol", "answer": "The Taj Mahal is located in the Indian state of India.", "latencyMs": 155.231, "correct": 0}
+{"id": "math-1", "model": "smol", "answer": "14 + 29 = 43.", "latencyMs": 126.639, "correct": 1}
+{"id": "math-2", "model": "smol", "answer": "To find the answer to the question \"How much is 18 times", "latencyMs": 208.82, "correct": 0}
+{"id": "math-3", "model": "smol", "answer": "To solve this problem, we need to isolate the variable (200 -", "latencyMs": 169.554, "correct": 0}
+{"id": "math-4", "model": "smol", "answer": "To find 15 percent of 80, we need to multiply", "latencyMs": 163.478, "correct": 0}
+{"id": "math-5", "model": "smol", "answer": "To solve for x, we need to isolate x on one side of the equation", "latencyMs": 174.189, "correct": 0}
+{"id": "math-6", "model": "smol", "answer": "Three hours is equal to 60 minutes.", "latencyMs": 221.758, "correct": 0}
+{"id": "math-7", "model": "smol", "answer": "Each number is doubled, so the next term is 3 * 2 =", "latencyMs": 220.397, "correct": 0}
+{"id": "math-8", "model": "smol", "answer": "7 squared is 7 * 7 = 49.", "latencyMs": 145.118, "correct": 1}
+{"id": "math-9", "model": "smol", "answer": "To find the number of items that are left, we need to subtract the number", "latencyMs": 236.037, "correct": 0}
+{"id": "math-10", "model": "smol", "answer": "To find the median of the given numbers, we first need to arrange the numbers", "latencyMs": 235.081, "correct": 0}
+{"id": "math-11", "model": "smol", "answer": "To find the greatest common divisor (GCD) of 18 and", "latencyMs": 367.469, "correct": 0}
+{"id": "math-12", "model": "smol", "answer": "A right angle is a 90-degree angle.", "latencyMs": 143.386, "correct": 1}
+{"id": "math-13", "model": "smol", "answer": "To find the day of the week, we need to convert the given day into", "latencyMs": 226.084, "correct": 0}
+{"id": "math-14", "model": "smol", "answer": "To find out how much money is spent on seven pens, we need to divide", "latencyMs": 230.879, "correct": 0}
+{"id": "math-15", "model": "smol", "answer": "To compare the size of 0.8 and 0.75,", "latencyMs": 250.393, "correct": 0}
+{"id": "math-16", "model": "smol", "answer": "To find the quotient, we need to divide 144 by", "latencyMs": 156.608, "correct": 0}
+{"id": "math-17", "model": "smol", "answer": "To calculate the perimeter of a square with side length 9, we can use", "latencyMs": 152.93, "correct": 0}
+{"id": "math-18", "model": "smol", "answer": "To find the mean, we need to add up all the numbers and divide by", "latencyMs": 197.603, "correct": 0}
+{"id": "math-19", "model": "smol", "answer": "There are 3 people shaking hands.", "latencyMs": 129.761, "correct": 0}
+{"id": "math-20", "model": "smol", "answer": "To find the distance traveled, we need to convert the given time to kilometers.", "latencyMs": 185.953, "correct": 0}
+{"id": "math-21", "model": "smol", "answer": "To find the smallest prime greater than 30, we need to find the", "latencyMs": 165.432, "correct": 0}
+{"id": "math-22", "model": "smol", "answer": "2.25 kilograms is equal to 2.25 grams.", "latencyMs": 184.466, "correct": 0}
+{"id": "math-23", "model": "smol", "answer": "The value of 5 factorial is 5 * 4 * 3", "latencyMs": 226.504, "correct": 0}
+{"id": "math-24", "model": "smol", "answer": "To evaluate (8 + 4) * 3, we need to follow", "latencyMs": 204.405, "correct": 0}
+{"id": "technical-1", "model": "smol", "answer": "Python prints the length of the string \"hello\".", "latencyMs": 142.89, "correct": 0}
+{"id": "technical-2", "model": "smol", "answer": "The JS value returned by typeof 123 is 123", "latencyMs": 219.086, "correct": 0}
+{"id": "technical-3", "model": "smol", "answer": "In SQL, the keywords \"ORDER BY\" and \"JOIN\" are used", "latencyMs": 243.239, "correct": 0}
+{"id": "technical-4", "model": "smol", "answer": "In C++, the C++ keyword for a class destructor's return", "latencyMs": 220.71, "correct": 0}
+{"id": "technical-5", "model": "smol", "answer": "The data structure that uses FIFO order is a First-In-First", "latencyMs": 261.238, "correct": 0}
+{"id": "technical-6", "model": "smol", "answer": "The given Python code is:", "latencyMs": 93.181, "correct": 0}
+{"id": "technical-7", "model": "smol", "answer": "The default port for HTTPS is 443. This is the port that", "latencyMs": 370.852, "correct": 1}
+{"id": "technical-8", "model": "smol", "answer": "To find the value of the list [9, 8, 7][", "latencyMs": 215.917, "correct": 0}
+{"id": "technical-9", "model": "smol", "answer": "The SQL aggregate counts rows in the following table:", "latencyMs": 208.486, "correct": 0}
+{"id": "technical-10", "model": "smol", "answer": "To list local branches in Git, you can use the following command:", "latencyMs": 157.951, "correct": 0}
+{"id": "technical-11", "model": "smol", "answer": "The Python keyword `def` is used to define a function definition. It is", "latencyMs": 160.997, "correct": 1}
+{"id": "technical-12", "model": "smol", "answer": "The `null` value in JavaScript is a special value that represents the absence", "latencyMs": 198.362, "correct": 0}
+{"id": "technical-13", "model": "smol", "answer": "In C++, when you divide two integers, the result is an integer.", "latencyMs": 178.345, "correct": 0}
+{"id": "technical-14", "model": "smol", "answer": "The HTTP method used to retrieve a resource is \"GET\". This is because the", "latencyMs": 180.917, "correct": 1}
+{"id": "technical-15", "model": "smol", "answer": "In Python, `abc()` returns a list of all the elements in the sequence", "latencyMs": 184.994, "correct": 0}
+{"id": "technical-16", "model": "smol", "answer": "In JavaScript, the `length` property returns the number of elements in an", "latencyMs": 191.307, "correct": 0}
+{"id": "technical-17", "model": "smol", "answer": "Python prints the sum of the numbers from 0 to 4.", "latencyMs": 145.606, "correct": 0}
+{"id": "technical-18", "model": "smol", "answer": "In Python, the `None` value represents a missing result. It is a", "latencyMs": 154.767, "correct": 1}
+{"id": "technical-19", "model": "smol", "answer": "The HTML tag used to create a hyperlink is the `<a>` tag", "latencyMs": 162.606, "correct": 1}
+{"id": "technical-20", "model": "smol", "answer": "In C++, the value of 3 << 2 is 10", "latencyMs": 185.682, "correct": 0}
+{"id": "technical-21", "model": "smol", "answer": "To find the result of SQL COALESCE(NULL, 5,", "latencyMs": 277.013, "correct": 0}
+{"id": "technical-22", "model": "smol", "answer": "In Python, the `**` operator is used to multiply two numbers. It", "latencyMs": 126.293, "correct": 0}
+{"id": "technical-23", "model": "smol", "answer": "CSS stands for Cascading Style Sheets. It is a style sheet language used in", "latencyMs": 155.499, "correct": 1}
+{"id": "technical-24", "model": "smol", "answer": "The command that shows the current directory in Bash is:", "latencyMs": 104.666, "correct": 0}
+{"id": "language-1", "model": "smol", "answer": "Hola espero.", "latencyMs": 91.323, "correct": 0}
+{"id": "language-2", "model": "smol", "answer": "The plural of child is children.", "latencyMs": 99.902, "correct": 1}
+{"id": "language-3", "model": "smol", "answer": "The opposite of hot is cold.", "latencyMs": 96.881, "correct": 1}
+{"id": "language-4", "model": "smol", "answer": "The correct spelling is \"receive.\"", "latencyMs": 114.327, "correct": 1}
+{"id": "language-5", "model": "smol", "answer": "The past tense of go is \"gone.\"", "latencyMs": 149.522, "correct": 0}
+{"id": "language-6", "model": "smol", "answer": "The first letter of mango is \"M\".", "latencyMs": 105.348, "correct": 1}
+{"id": "language-7", "model": "smol", "answer": "Merci is a French phrase that translates to \"thank you.\"", "latencyMs": 143.977, "correct": 1}
+{"id": "language-8", "model": "smol", "answer": "bread and flour", "latencyMs": 62.674, "correct": 0}
+{"id": "language-9", "model": "smol", "answer": "The verb in 'Birds fly high' is 'fly'.", "latencyMs": 156.006, "correct": 1}
+{"id": "language-10", "model": "smol", "answer": "In Spanish, the word \"apple\" is \"ap\u00e9lho.\"", "latencyMs": 185.994, "correct": 0}
+{"id": "language-11", "model": "smol", "answer": "The letters in the word \"elppa\" are:", "latencyMs": 191.185, "correct": 0}
+{"id": "language-12", "model": "smol", "answer": "The color that rhymes with bed is blue.", "latencyMs": 125.422, "correct": 0}
+{"id": "language-13", "model": "smol", "answer": "The final letter of piano is \"p\".", "latencyMs": 133.797, "correct": 0}
+{"id": "language-14", "model": "smol", "answer": "She is ready.", "latencyMs": 80.317, "correct": 1}
+{"id": "language-15", "model": "smol", "answer": "The comparative form of good is good.", "latencyMs": 91.424, "correct": 0}
+{"id": "language-16", "model": "smol", "answer": "A synonym for quick starting with f is quick-starting with f.", "latencyMs": 150.305, "correct": 0}
+{"id": "language-17", "model": "smol", "answer": "The word \"train\" comes first alphabetically because it is the first word in", "latencyMs": 220.489, "correct": 0}
+{"id": "language-18", "model": "smol", "answer": "The English word for 11 is \"11.\"", "latencyMs": 145.706, "correct": 0}
+{"id": "language-19", "model": "smol", "answer": "The singular form of mice is \"mice.\"", "latencyMs": 127.781, "correct": 0}
+{"id": "language-20", "model": "smol", "answer": "I ate an orange.", "latencyMs": 85.514, "correct": 1}
+{"id": "language-21", "model": "smol", "answer": "The opposite of increase is decrease.", "latencyMs": 77.251, "correct": 1}
+{"id": "language-22", "model": "smol", "answer": "The past tense of \"teach\" is \"teach.\"", "latencyMs": 144.683, "correct": 0}
+{"id": "language-23", "model": "smol", "answer": "The word planet has 10 letters.", "latencyMs": 119.946, "correct": 0}
+{"id": "language-24", "model": "smol", "answer": "In Spanish, the word \"dog\" is \"pajar\u00f3n.\"", "latencyMs": 189.985, "correct": 0}
+{"id": "facts-1", "model": "qwen", "answer": "Tokyo", "latencyMs": 185.09, "correct": 1}
+{"id": "facts-2", "model": "qwen", "answer": "Mars", "latencyMs": 209.257, "correct": 1}
+{"id": "facts-3", "model": "qwen", "answer": "Pacific Ocean", "latencyMs": 144.895, "correct": 1}
+{"id": "facts-4", "model": "qwen", "answer": "Water (H2O)", "latencyMs": 453.569, "correct": 0}
+{"id": "facts-5", "model": "qwen", "answer": "8", "latencyMs": 137.956, "correct": 1}
+{"id": "facts-6", "model": "qwen", "answer": "Au", "latencyMs": 131.214, "correct": 1}
+{"id": "facts-7", "model": "qwen", "answer": "Portuguese", "latencyMs": 193.838, "correct": 1}
+{"id": "facts-8", "model": "qwen", "answer": "Africa", "latencyMs": 111.759, "correct": 1}
+{"id": "facts-9", "model": "qwen", "answer": "Moon", "latencyMs": 140.95, "correct": 1}
+{"id": "facts-10", "model": "qwen", "answer": "William Shakespeare", "latencyMs": 146.601, "correct": 1}
+{"id": "facts-11", "model": "qwen", "answer": "January", "latencyMs": 174.047, "correct": 1}
+{"id": "facts-12", "model": "qwen", "answer": "Square root symbol is called \"sqrt\".", "latencyMs": 366.291, "correct": 0}
+{"id": "facts-13", "model": "qwen", "answer": "6 sides", "latencyMs": 186.444, "correct": 1}
+{"id": "facts-14", "model": "qwen", "answer": "Indian Rupee (INR)", "latencyMs": 332.953, "correct": 1}
+{"id": "facts-15", "model": "qwen", "answer": "Bimetallic thermometer", "latencyMs": 194.03, "correct": 1}
+{"id": "facts-16", "model": "qwen", "answer": "Mercury", "latencyMs": 157.311, "correct": 1}
+{"id": "facts-17", "model": "qwen", "answer": "0\u00b0C", "latencyMs": 200.881, "correct": 1}
+{"id": "facts-18", "model": "qwen", "answer": "Toronto", "latencyMs": 94.883, "correct": 0}
+{"id": "facts-19", "model": "qwen", "answer": "Heart", "latencyMs": 136.936, "correct": 1}
+{"id": "facts-20", "model": "qwen", "answer": "H2O", "latencyMs": 374.506, "correct": 1}
+{"id": "facts-21", "model": "qwen", "answer": "Mount Everest", "latencyMs": 183.845, "correct": 1}
+{"id": "facts-22", "model": "qwen", "answer": "28", "latencyMs": 148.265, "correct": 0}
+{"id": "facts-23", "model": "qwen", "answer": "Nitrogen", "latencyMs": 166.861, "correct": 1}
+{"id": "facts-24", "model": "qwen", "answer": "India", "latencyMs": 176.418, "correct": 1}
+{"id": "math-1", "model": "qwen", "answer": "43", "latencyMs": 170.91, "correct": 1}
+{"id": "math-2", "model": "qwen", "answer": "108", "latencyMs": 175.407, "correct": 1}
+{"id": "math-3", "model": "qwen", "answer": "43", "latencyMs": 132.645, "correct": 0}
+{"id": "math-4", "model": "qwen", "answer": "12", "latencyMs": 173.338, "correct": 1}
+{"id": "math-5", "model": "qwen", "answer": "x = 9", "latencyMs": 314.804, "correct": 1}
+{"id": "math-6", "model": "qwen", "answer": "180 minutes", "latencyMs": 208.215, "correct": 1}
+{"id": "math-7", "model": "qwen", "answer": "48", "latencyMs": 257.62, "correct": 1}
+{"id": "math-8", "model": "qwen", "answer": "49", "latencyMs": 127.144, "correct": 1}
+{"id": "math-9", "model": "qwen", "answer": "12", "latencyMs": 159.676, "correct": 1}
+{"id": "math-10", "model": "qwen", "answer": "4", "latencyMs": 138.606, "correct": 1}
+{"id": "math-11", "model": "qwen", "answer": "12", "latencyMs": 189.219, "correct": 0}
+{"id": "math-12", "model": "qwen", "answer": "90 degrees", "latencyMs": 153.859, "correct": 1}
+{"id": "math-13", "model": "qwen", "answer": "day eight", "latencyMs": 114.921, "correct": 0}
+{"id": "math-14", "model": "qwen", "answer": "7 pens cost 56 rupees.", "latencyMs": 260.684, "correct": 1}
+{"id": "math-15", "model": "qwen", "answer": "0.8", "latencyMs": 152.923, "correct": 1}
+{"id": "math-16", "model": "qwen", "answer": "12", "latencyMs": 131.245, "correct": 1}
+{"id": "math-17", "model": "qwen", "answer": "27", "latencyMs": 130.104, "correct": 0}
+{"id": "math-18", "model": "qwen", "answer": "7", "latencyMs": 108.528, "correct": 0}
+{"id": "math-19", "model": "qwen", "answer": "6", "latencyMs": 118.303, "correct": 0}
+{"id": "math-20", "model": "qwen", "answer": "150", "latencyMs": 171.006, "correct": 1}
+{"id": "math-21", "model": "qwen", "answer": "31", "latencyMs": 153.279, "correct": 1}
+{"id": "math-22", "model": "qwen", "answer": "2250 grams.", "latencyMs": 326.887, "correct": 1}
+{"id": "math-23", "model": "qwen", "answer": "5! = 5 \u00d7 4 \u00d7 3 \u00d7 2 \u00d7", "latencyMs": 397.602, "correct": 0}
+{"id": "math-24", "model": "qwen", "answer": "42", "latencyMs": 140.08, "correct": 0}
+{"id": "technical-1", "model": "qwen", "answer": "\"6\"", "latencyMs": 161.999, "correct": 0}
+{"id": "technical-2", "model": "qwen", "answer": "\"number\"", "latencyMs": 174.572, "correct": 1}
+{"id": "technical-3", "model": "qwen", "answer": "WHERE", "latencyMs": 122.502, "correct": 0}
+{"id": "technical-4", "model": "qwen", "answer": "`virtual`", "latencyMs": 231.139, "correct": 0}
+{"id": "technical-5", "model": "qwen", "answer": "Array", "latencyMs": 80.777, "correct": 0}
+{"id": "technical-6", "model": "qwen", "answer": "7", "latencyMs": 97.415, "correct": 0}
+{"id": "technical-7", "model": "qwen", "answer": "443", "latencyMs": 135.183, "correct": 1}
+{"id": "technical-8", "model": "qwen", "answer": "8", "latencyMs": 167.399, "correct": 1}
+{"id": "technical-9", "model": "qwen", "answer": "COUNT", "latencyMs": 114.298, "correct": 1}
+{"id": "technical-10", "model": "qwen", "answer": "`git branch`", "latencyMs": 160.889, "correct": 1}
+{"id": "technical-11", "model": "qwen", "answer": "`def`", "latencyMs": 160.493, "correct": 1}
+{"id": "technical-12", "model": "qwen", "answer": "false", "latencyMs": 91.569, "correct": 1}
+{"id": "technical-13", "model": "qwen", "answer": "`3`", "latencyMs": 180.473, "correct": 1}
+{"id": "technical-14", "model": "qwen", "answer": "GET", "latencyMs": 130.471, "correct": 1}
+{"id": "technical-15", "model": "qwen", "answer": "'abc'[::-1] returns 'cba'.", "latencyMs": 263.491, "correct": 1}
+{"id": "technical-16", "model": "qwen", "answer": "3", "latencyMs": 142.228, "correct": 1}
+{"id": "technical-17", "model": "qwen", "answer": "4", "latencyMs": 102.783, "correct": 0}
+{"id": "technical-18", "model": "qwen", "answer": "`None`", "latencyMs": 175.106, "correct": 1}
+{"id": "technical-19", "model": "qwen", "answer": "<a>", "latencyMs": 109.66, "correct": 1}
+{"id": "technical-20", "model": "qwen", "answer": "6", "latencyMs": 132.607, "correct": 0}
+{"id": "technical-21", "model": "qwen", "answer": "9", "latencyMs": 145.825, "correct": 0}
+{"id": "technical-22", "model": "qwen", "answer": "32", "latencyMs": 124.519, "correct": 1}
+{"id": "technical-23", "model": "qwen", "answer": "Cascading Style Sheets", "latencyMs": 193.346, "correct": 1}
+{"id": "technical-24", "model": "qwen", "answer": "`pwd`", "latencyMs": 130.85, "correct": 1}
+{"id": "language-1", "model": "qwen", "answer": "Hola.", "latencyMs": 120.215, "correct": 1}
+{"id": "language-2", "model": "qwen", "answer": "children", "latencyMs": 127.415, "correct": 1}
+{"id": "language-3", "model": "qwen", "answer": "Cold", "latencyMs": 145.88, "correct": 1}
+{"id": "language-4", "model": "qwen", "answer": "receive", "latencyMs": 107.313, "correct": 1}
+{"id": "language-5", "model": "qwen", "answer": "went", "latencyMs": 111.844, "correct": 1}
+{"id": "language-6", "model": "qwen", "answer": "M", "latencyMs": 133.313, "correct": 1}
+{"id": "language-7", "model": "qwen", "answer": "Thank you.", "latencyMs": 118.015, "correct": 1}
+{"id": "language-8", "model": "qwen", "answer": "bread and butter.", "latencyMs": 130.103, "correct": 1}
+{"id": "language-9", "model": "qwen", "answer": "fly", "latencyMs": 100.466, "correct": 1}
+{"id": "language-10", "model": "qwen", "answer": "Appel", "latencyMs": 137.698, "correct": 0}
+{"id": "language-11", "model": "qwen", "answer": "apple", "latencyMs": 109.295, "correct": 1}
+{"id": "language-12", "model": "qwen", "answer": "Blue", "latencyMs": 133.249, "correct": 0}
+{"id": "language-13", "model": "qwen", "answer": "p", "latencyMs": 104.592, "correct": 0}
+{"id": "language-14", "model": "qwen", "answer": "is", "latencyMs": 108.516, "correct": 1}
+{"id": "language-15", "model": "qwen", "answer": "gooder", "latencyMs": 123.802, "correct": 0}
+{"id": "language-16", "model": "qwen", "answer": "quick start", "latencyMs": 107.327, "correct": 0}
+{"id": "language-17", "model": "qwen", "answer": "zebra", "latencyMs": 164.252, "correct": 0}
+{"id": "language-18", "model": "qwen", "answer": "Eleven", "latencyMs": 141.27, "correct": 1}
+{"id": "language-19", "model": "qwen", "answer": "mouse", "latencyMs": 111.89, "correct": 1}
+{"id": "language-20", "model": "qwen", "answer": "an", "latencyMs": 142.832, "correct": 1}
+{"id": "language-21", "model": "qwen", "answer": "Decrease", "latencyMs": 116.017, "correct": 1}
+{"id": "language-22", "model": "qwen", "answer": "taught", "latencyMs": 122.552, "correct": 1}
+{"id": "language-23", "model": "qwen", "answer": "6", "latencyMs": 100.506, "correct": 1}
+{"id": "language-24", "model": "qwen", "answer": "Perro", "latencyMs": 95.925, "correct": 1}

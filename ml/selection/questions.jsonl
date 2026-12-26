@@ -1,0 +1,96 @@
+{"id": "facts-1", "prompt": "What is the capital of Japan?", "answers": ["Tokyo"], "split": "train"}
+{"id": "facts-2", "prompt": "Which planet is called the red planet?", "answers": ["Mars"], "split": "train"}
+{"id": "facts-3", "prompt": "What is the largest ocean on Earth?", "answers": ["Pacific", "Pacific Ocean"], "split": "test"}
+{"id": "facts-4", "prompt": "What gas do plants absorb for photosynthesis?", "answers": ["carbon dioxide", "CO2"], "split": "train"}
+{"id": "facts-5", "prompt": "How many bits are in one byte?", "answers": ["8", "eight"], "split": "train"}
+{"id": "facts-6", "prompt": "What is the chemical symbol for gold?", "answers": ["Au"], "split": "train"}
+{"id": "facts-7", "prompt": "Which language is spoken in Brazil officially?", "answers": ["Portuguese"], "split": "test"}
+{"id": "facts-8", "prompt": "Which continent contains Kenya?", "answers": ["Africa"], "split": "train"}
+{"id": "facts-9", "prompt": "Name Earth's natural satellite.", "answers": ["Moon", "the Moon"], "split": "test"}
+{"id": "facts-10", "prompt": "Who wrote Hamlet?", "answers": ["William Shakespeare", "Shakespeare"], "split": "test"}
+{"id": "facts-11", "prompt": "What is the first month of the year?", "answers": ["January"], "split": "train"}
+{"id": "facts-12", "prompt": "What is the square root symbol called?", "answers": ["radical", "radical sign"], "split": "train"}
+{"id": "facts-13", "prompt": "How many sides does a hexagon have?", "answers": ["6", "six"], "split": "train"}
+{"id": "facts-14", "prompt": "What currency is used in India?", "answers": ["rupee", "Indian rupee", "INR", "rupees"], "split": "train"}
+{"id": "facts-15", "prompt": "What instrument measures temperature?", "answers": ["thermometer", "a thermometer"], "split": "train"}
+{"id": "facts-16", "prompt": "Which planet is closest to the Sun?", "answers": ["Mercury"], "split": "test"}
+{"id": "facts-17", "prompt": "What is the freezing point of pure water in degrees Celsius at 1 atm?", "answers": ["0", "zero", "0\u00b0C"], "split": "train"}
+{"id": "facts-18", "prompt": "What is the capital of Canada?", "answers": ["Ottawa"], "split": "train"}
+{"id": "facts-19", "prompt": "Which organ pumps blood through the body?", "answers": ["heart", "the heart"], "split": "train"}
+{"id": "facts-20", "prompt": "What is the chemical formula of water?", "answers": ["H2O"], "split": "train"}
+{"id": "facts-21", "prompt": "What is the tallest mountain above sea level?", "answers": ["Everest", "Mount Everest", "Mt Everest"], "split": "test"}
+{"id": "facts-22", "prompt": "How many days are in a leap year?", "answers": ["366"], "split": "train"}
+{"id": "facts-23", "prompt": "What gas makes up most of Earth's atmosphere?", "answers": ["nitrogen", "N2"], "split": "train"}
+{"id": "facts-24", "prompt": "Which country is home to the Taj Mahal?", "answers": ["India"], "split": "train"}
+{"id": "math-1", "prompt": "Evaluate 14 + 29.", "answers": ["43"], "split": "train"}
+{"id": "math-2", "prompt": "How much is 18 times 6?", "answers": ["108"], "split": "train"}
+{"id": "math-3", "prompt": "What is 200 minus 57?", "answers": ["143"], "split": "test"}
+{"id": "math-4", "prompt": "Find 15 percent of 80.", "answers": ["12"], "split": "train"}
+{"id": "math-5", "prompt": "Solve for x if 2x + 4 = 22.", "answers": ["9", "x = 9", "x=9"], "split": "train"}
+{"id": "math-6", "prompt": "How many minutes are in three hours?", "answers": ["180"], "split": "train"}
+{"id": "math-7", "prompt": "Give the next term if each number is doubled: 3, 6, 12, 24.", "answers": ["48"], "split": "train"}
+{"id": "math-8", "prompt": "Compute 7 squared.", "answers": ["49"], "split": "train"}
+{"id": "math-9", "prompt": "How many items remain if 5 are taken from 17?", "answers": ["12"], "split": "test"}
+{"id": "math-10", "prompt": "Find the median of 9, 2, 4.", "answers": ["4"], "split": "train"}
+{"id": "math-11", "prompt": "What is the greatest common divisor of 18 and 24?", "answers": ["6"], "split": "test"}
+{"id": "math-12", "prompt": "How many degrees in a right angle?", "answers": ["90", "90 degrees", "90\u00b0"], "split": "test"}
+{"id": "math-13", "prompt": "If Monday is day one, what is day five?", "answers": ["Friday"], "split": "train"}
+{"id": "math-14", "prompt": "One pen costs 8 rupees. How much for seven pens in rupees?", "answers": ["56"], "split": "train"}
+{"id": "math-15", "prompt": "Which is larger, 0.8 or 0.75?", "answers": ["0.8"], "split": "train"}
+{"id": "math-16", "prompt": "What is 144 divided by 12?", "answers": ["12"], "split": "train"}
+{"id": "math-17", "prompt": "Calculate the perimeter of a square with side 9.", "answers": ["36"], "split": "train"}
+{"id": "math-18", "prompt": "What is the mean of 4, 8 and 12?", "answers": ["8"], "split": "test"}
+{"id": "math-19", "prompt": "If 3 people shake hands once with each other, how many handshakes occur?", "answers": ["3", "three"], "split": "train"}
+{"id": "math-20", "prompt": "A train travels at 60 km per hour for 2.5 hours. Distance in km?", "answers": ["150"], "split": "train"}
+{"id": "math-21", "prompt": "What is the smallest prime greater than 30?", "answers": ["31"], "split": "train"}
+{"id": "math-22", "prompt": "Convert 2.25 kilograms to grams.", "answers": ["2250", "2,250"], "split": "train"}
+{"id": "math-23", "prompt": "What is the value of 5 factorial?", "answers": ["120"], "split": "test"}
+{"id": "math-24", "prompt": "Evaluate (8 + 4) * 3.", "answers": ["36"], "split": "train"}
+{"id": "technical-1", "prompt": "What does Python print with print(len('hello'))?", "answers": ["5"], "split": "train"}
+{"id": "technical-2", "prompt": "What JS value is returned by typeof 123?", "answers": ["number"], "split": "train"}
+{"id": "technical-3", "prompt": "In SQL which keyword sorts rows: WHERE, ORDER BY or JOIN?", "answers": ["ORDER BY"], "split": "test"}
+{"id": "technical-4", "prompt": "Give the C++ keyword for a class destructor's return type, or none if absent.", "answers": ["none"], "split": "train"}
+{"id": "technical-5", "prompt": "What data structure uses FIFO order?", "answers": ["queue", "a queue"], "split": "train"}
+{"id": "technical-6", "prompt": "Evaluate Python 10 % 3.", "answers": ["1"], "split": "test"}
+{"id": "technical-7", "prompt": "What is the default port for HTTPS?", "answers": ["443"], "split": "train"}
+{"id": "technical-8", "prompt": "What is the value of Python list [9, 8, 7][1]?", "answers": ["8"], "split": "test"}
+{"id": "technical-9", "prompt": "Which SQL aggregate counts rows?", "answers": ["COUNT", "COUNT(*)", "COUNT()"], "split": "train"}
+{"id": "technical-10", "prompt": "Which Git command lists local branches?", "answers": ["git branch"], "split": "train"}
+{"id": "technical-11", "prompt": "Which Python keyword starts a function definition?", "answers": ["def"], "split": "train"}
+{"id": "technical-12", "prompt": "What does JS Boolean(0) return?", "answers": ["false"], "split": "train"}
+{"id": "technical-13", "prompt": "In C++, what does integer division 7 / 2 yield?", "answers": ["3"], "split": "test"}
+{"id": "technical-14", "prompt": "Which HTTP method is typically used to retrieve a resource?", "answers": ["GET"], "split": "train"}
+{"id": "technical-15", "prompt": "What does Python 'abc'[::-1] return?", "answers": ["cba"], "split": "train"}
+{"id": "technical-16", "prompt": "In JavaScript what is [1,2,3].length?", "answers": ["3"], "split": "test"}
+{"id": "technical-17", "prompt": "What does Python print with print(sum(range(4)))?", "answers": ["6"], "split": "train"}
+{"id": "technical-18", "prompt": "What Python value represents a missing result by default?", "answers": ["None"], "split": "train"}
+{"id": "technical-19", "prompt": "Which HTML tag creates a hyperlink?", "answers": ["a", "<a>", "anchor"], "split": "train"}
+{"id": "technical-20", "prompt": "In C++, what is the value of 3 << 2?", "answers": ["12"], "split": "train"}
+{"id": "technical-21", "prompt": "What is the result of SQL COALESCE(NULL, 5, 9)?", "answers": ["5"], "split": "train"}
+{"id": "technical-22", "prompt": "What is Python's 2 ** 5?", "answers": ["32"], "split": "test"}
+{"id": "technical-23", "prompt": "What does CSS stand for?", "answers": ["Cascading Style Sheets"], "split": "train"}
+{"id": "technical-24", "prompt": "Which command shows the current directory in Bash?", "answers": ["pwd"], "split": "train"}
+{"id": "language-1", "prompt": "Translate hello into Spanish.", "answers": ["hola"], "split": "train"}
+{"id": "language-2", "prompt": "Give the plural of child.", "answers": ["children"], "split": "train"}
+{"id": "language-3", "prompt": "Give the opposite of hot.", "answers": ["cold"], "split": "test"}
+{"id": "language-4", "prompt": "Correct the spelling: recieve.", "answers": ["receive"], "split": "train"}
+{"id": "language-5", "prompt": "What is the past tense of go?", "answers": ["went"], "split": "train"}
+{"id": "language-6", "prompt": "Give the first letter of mango.", "answers": ["m"], "split": "train"}
+{"id": "language-7", "prompt": "Translate French merci into English.", "answers": ["thank you", "thanks"], "split": "train"}
+{"id": "language-8", "prompt": "Complete the phrase: bread and ___.", "answers": ["butter"], "split": "train"}
+{"id": "language-9", "prompt": "Which is the verb in 'Birds fly high'?", "answers": ["fly"], "split": "train"}
+{"id": "language-10", "prompt": "Translate apple into Spanish.", "answers": ["manzana"], "split": "train"}
+{"id": "language-11", "prompt": "Rearrange these letters into a fruit: elppa.", "answers": ["apple"], "split": "train"}
+{"id": "language-12", "prompt": "Name the color that rhymes with bed.", "answers": ["red"], "split": "train"}
+{"id": "language-13", "prompt": "What is the final letter of piano?", "answers": ["o"], "split": "train"}
+{"id": "language-14", "prompt": "Choose the correct word: She (is/are) ready.", "answers": ["is"], "split": "test"}
+{"id": "language-15", "prompt": "What is the comparative form of good?", "answers": ["better"], "split": "train"}
+{"id": "language-16", "prompt": "Give a synonym for quick starting with f.", "answers": ["fast"], "split": "train"}
+{"id": "language-17", "prompt": "Which word comes first alphabetically: zebra, chair, train?", "answers": ["chair"], "split": "train"}
+{"id": "language-18", "prompt": "Write the English word for 11.", "answers": ["eleven"], "split": "train"}
+{"id": "language-19", "prompt": "What is the singular form of mice?", "answers": ["mouse"], "split": "test"}
+{"id": "language-20", "prompt": "Fill in the article: I ate __ orange.", "answers": ["an"], "split": "train"}
+{"id": "language-21", "prompt": "What is the opposite of increase?", "answers": ["decrease"], "split": "test"}
+{"id": "language-22", "prompt": "What is the past tense of teach?", "answers": ["taught"], "split": "train"}
+{"id": "language-23", "prompt": "How many letters are in the word planet?", "answers": ["6", "six"], "split": "test"}
+{"id": "language-24", "prompt": "Translate dog into Spanish.", "answers": ["perro"], "split": "test"}

@@ -89,3 +89,20 @@ test('disabled candidates disappear from the API and cannot silently downgrade a
   assert.equal(body.error, 'NO_ELIGIBLE_MODEL')
   assert.equal(body.selected, null)
 })
+
+test('learned routing bypasses keyword overrides and never echoes raw upstream text', async () => {
+  const app = createApp(async (url) => {
+    assert.equal(url, 'http://127.0.0.1:8000/select')
+    return Response.json({ model: 'SmolLM2-135M-Instruct', prompt: 'private' })
+  })
+  await request(app).post('/api/v1/route/learned').send({ prompt: 'Prove this' })
+    .expect(200, { model: 'SmolLM2-135M-Instruct', source: 'learned', preview: true })
+})
+
+test('learned preview rejects invalid inputs and fails visibly without a selector', async () => {
+  const post = (send: typeof fetch, prompt = 'Hello') =>
+    request(createApp(send)).post('/api/v1/route/learned').send({ prompt })
+  await post(async () => Response.json({ model: 'unknown' })).expect(502)
+  await post(async () => { throw new Error('offline') }).expect(503)
+  await post(fetch, 'x'.repeat(501)).expect(400)
+})

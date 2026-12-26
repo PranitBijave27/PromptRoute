@@ -1,0 +1,32 @@
+{
+  "train": 72,
+  "test": 24,
+  "eitherCorrect": 18,
+  "smol": {
+    "exact": 0,
+    "correct": 8,
+    "medianGenerationMs": 148.0755,
+    "selections": {
+      "smol": 24,
+      "qwen": 0
+    }
+  },
+  "qwen": {
+    "exact": 18,
+    "correct": 18,
+    "medianGenerationMs": 143.56150000000002,
+    "selections": {
+      "smol": 0,
+      "qwen": 24
+    }
+  },
+  "learned": {
+    "exact": 16,
+    "correct": 16,
+    "medianGenerationMs": 143.56150000000002,
+    "selections": {
+      "smol": 2,
+      "qwen": 22
+    }
+  }
+}
