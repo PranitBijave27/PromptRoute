@@ -1,6 +1,7 @@
 import express, { type ErrorRequestHandler } from 'express'
+import { classify } from './classifier.ts'
 
-export function createApp() {
+export function createApp(send: typeof fetch = fetch) {
   const app = express()
   app.disable('x-powered-by')
   app.use(express.json({ limit: '16kb' }))
@@ -8,6 +9,8 @@ export function createApp() {
   app.get('/health', (_req, res) => {
     res.json({ ok: true })
   })
+
+  app.post('/api/v1/classify', classify(send))
 
   app.use((_req, res) => {
     res.status(404).json({ error: 'NOT_FOUND' })
