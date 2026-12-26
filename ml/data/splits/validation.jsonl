@@ -1,0 +1,32 @@
+{"id":"pr-072","prompt":"Explain how TCP interprets packet loss during slow start and congestion avoidance.","task":"knowledge","complexity":"advanced","group":"g-072"}
+{"id":"pr-132","prompt":"750 ms vs 0.8 s, which is slower?","task":"reasoning","complexity":"basic","group":"g-036"}
+{"id":"pr-096","prompt":"Create a product launch email and matching FAQ for a free calendar app that works offline but cannot share events.","task":"writing","complexity":"advanced","group":"g-096"}
+{"id":"pr-192","prompt":"Announce a free offline calendar by email and answer likely questions in a FAQ. Be clear that sharing events is unavailable.","task":"writing","complexity":"advanced","group":"g-096"}
+{"id":"pr-008","prompt":"Give me a real life example of a queue.","task":"knowledge","complexity":"basic","group":"g-008"}
+{"id":"pr-054","prompt":"Give me a one line caption for my graduation photo.","task":"writing","complexity":"basic","group":"g-054"}
+{"id":"pr-015","prompt":"Describe the roles of quorum and leader election during a network partition.","task":"knowledge","complexity":"advanced","group":"g-015"}
+{"id":"pr-168","prompt":"How does a TCP sender change its window across startup, steady growth and packet loss?","task":"knowledge","complexity":"advanced","group":"g-072"}
+{"id":"pr-075","prompt":"Make a CSS rule for a red heading.","task":"coding","complexity":"basic","group":"g-075"}
+{"id":"pr-187","prompt":"Need a subject line for moving my meeting.","task":"writing","complexity":"basic","group":"g-091"}
+{"id":"pr-111","prompt":"What do elections and quorum rules do when network links split a cluster?","task":"knowledge","complexity":"advanced","group":"g-015"}
+{"id":"pr-176","prompt":"Build a debounced React search box that ignores old responses arriving late.","task":"coding","complexity":"advanced","group":"g-080"}
+{"id":"pr-153","prompt":"A bad deployment interrupted service for twenty minutes. Draft a postmortem including timeline, impact and next steps without guessing user counts.","task":"writing","complexity":"advanced","group":"g-057"}
+{"id":"pr-171","prompt":"CSS for red h1 text please","task":"coding","complexity":"basic","group":"g-075"}
+{"id":"pr-144","prompt":"Give numbers showing accuracy rising while macro averaged F1 drops.","task":"reasoning","complexity":"advanced","group":"g-048"}
+{"id":"pr-032","prompt":"Implement a trie supporting insertion, deletion and prefix counts when words repeat.","task":"coding","complexity":"advanced","group":"g-032"}
+{"id":"pr-128","prompt":"Need a prefix tree implementation with insert, delete and prefix counts including repeated words.","task":"coding","complexity":"advanced","group":"g-032"}
+{"id":"pr-048","prompt":"Why can accuracy improve while macro F1 falls? Construct a numerical example.","task":"reasoning","complexity":"advanced","group":"g-048"}
+{"id":"pr-143","prompt":"Jobs A and B last 3 and 5 hours. C needs both and takes 2 hours. Prove the fastest schedules for one worker and for two.","task":"reasoning","complexity":"advanced","group":"g-047"}
+{"id":"pr-082","prompt":"Pick the median of 1, 9 and 4.","task":"reasoning","complexity":"basic","group":"g-082"}
+{"id":"pr-150","prompt":"Caption my graduation picture in one line.","task":"writing","complexity":"basic","group":"g-054"}
+{"id":"pr-170","prompt":"How do I turn a string into lowercase in python code?","task":"coding","complexity":"basic","group":"g-074"}
+{"id":"pr-066","prompt":"What is evaporation?","task":"knowledge","complexity":"basic","group":"g-066"}
+{"id":"pr-036","prompt":"Which takes longer, 0.8 seconds or 750 milliseconds?","task":"reasoning","complexity":"basic","group":"g-036"}
+{"id":"pr-080","prompt":"Write a React search component with debounce and stale response protection.","task":"coding","complexity":"advanced","group":"g-080"}
+{"id":"pr-074","prompt":"Show a Python expression to lowercase a string.","task":"coding","complexity":"basic","group":"g-074"}
+{"id":"pr-162","prompt":"What happens to water when it evaporates?","task":"knowledge","complexity":"basic","group":"g-066"}
+{"id":"pr-178","prompt":"Which is the middle value after sorting 9,4,1?","task":"reasoning","complexity":"basic","group":"g-082"}
+{"id":"pr-104","prompt":"Where would I see a queue outside programming?","task":"knowledge","complexity":"basic","group":"g-008"}
+{"id":"pr-057","prompt":"Draft an incident report for a 20 minute outage caused by a bad release. Include a timeline, impact and follow-up actions without inventing user counts.","task":"writing","complexity":"advanced","group":"g-057"}
+{"id":"pr-091","prompt":"Write an email subject asking to reschedule a meeting.","task":"writing","complexity":"basic","group":"g-091"}
+{"id":"pr-047","prompt":"Two tasks take 3 and 5 hours and can run together. A third takes 2 hours after both finish. Compare one and two worker schedules and prove the minimum time.","task":"reasoning","complexity":"advanced","group":"g-047"}

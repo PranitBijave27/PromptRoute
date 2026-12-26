@@ -1,0 +1,128 @@
+{"id":"pr-026","prompt":"Write a PostgreSQL query to find each customer's longest streak of consecutive purchase days.","task":"coding","complexity":"advanced","group":"g-026"}
+{"id":"pr-145","prompt":"Thank my interviewer in two lines.","task":"writing","complexity":"basic","group":"g-049"}
+{"id":"pr-112","prompt":"When can a compiler reuse stack space across recursive calls and how are these frames usually built?","task":"knowledge","complexity":"advanced","group":"g-016"}
+{"id":"pr-113","prompt":"Need a string reversal function in cpp.","task":"coding","complexity":"basic","group":"g-017"}
+{"id":"pr-182","prompt":"Minimize worst case drops to locate a breaking floor in a 100 floor building with two eggs. Justify optimality.","task":"reasoning","complexity":"advanced","group":"g-086"}
+{"id":"pr-083","prompt":"I have 8 slots and 5 are occupied. How many are free?","task":"reasoning","complexity":"basic","group":"g-083"}
+{"id":"pr-109","prompt":"Explain the path of gradient descent in a narrow valley with and without momentum.","task":"knowledge","complexity":"advanced","group":"g-013"}
+{"id":"pr-092","prompt":"Translate good morning to Hindi.","task":"writing","complexity":"basic","group":"g-092"}
+{"id":"pr-013","prompt":"How does gradient descent interact with momentum near a narrow valley?","task":"knowledge","complexity":"advanced","group":"g-013"}
+{"id":"pr-090","prompt":"Change 'Riya wrote the letter' into passive voice.","task":"writing","complexity":"basic","group":"g-090"}
+{"id":"pr-160","prompt":"Document an offline notes application with setup steps, an example user journey and sync failure troubleshooting.","task":"writing","complexity":"advanced","group":"g-064"}
+{"id":"pr-068","prompt":"I am reading a tutorial and the author keeps referring to JSON without expanding it. What does it stand for?","task":"knowledge","complexity":"basic","group":"g-068"}
+{"id":"pr-017","prompt":"C++ function to reverse a string please.","task":"coding","complexity":"basic","group":"g-017"}
+{"id":"pr-101","prompt":"What does an API gateway do?","task":"knowledge","complexity":"basic","group":"g-005"}
+{"id":"pr-087","prompt":"Choose between polling and webhooks for delayed order updates when clients go offline. Defend the design.","task":"reasoning","complexity":"advanced","group":"g-087"}
+{"id":"pr-005","prompt":"What is an API gateway?","task":"knowledge","complexity":"basic","group":"g-005"}
+{"id":"pr-191","prompt":"Connect three inventions in a guided museum talk for children. Repeat a question and end with an audience activity.","task":"writing","complexity":"advanced","group":"g-095"}
+{"id":"pr-035","prompt":"If all roses are flowers and this is a rose, is it a flower?","task":"reasoning","complexity":"basic","group":"g-035"}
+{"id":"pr-084","prompt":"A number ending in zero is even. Is 120 even?","task":"reasoning","complexity":"basic","group":"g-084"}
+{"id":"pr-030","prompt":"Write Python to merge overlapping intervals while preserving original source IDs.","task":"coding","complexity":"advanced","group":"g-030"}
+{"id":"pr-099","prompt":"I got a 404 from a website. What does it mean?","task":"knowledge","complexity":"basic","group":"g-003"}
+{"id":"pr-012","prompt":"Explain why attention needs positional information and how a mask affects decoding.","task":"knowledge","complexity":"advanced","group":"g-012"}
+{"id":"pr-064","prompt":"Create a README for an offline notes app with setup, a sample workflow and troubleshooting for failed sync.","task":"writing","complexity":"advanced","group":"g-064"}
+{"id":"pr-014","prompt":"Explain how a database recovers committed changes after a crash using its write ahead log.","task":"knowledge","complexity":"advanced","group":"g-014"}
+{"id":"pr-009","prompt":"Explain how snapshot isolation permits write skew using a hospital shift example.","task":"knowledge","complexity":"advanced","group":"g-009"}
+{"id":"pr-117","prompt":"Show me a TS book type with a numeric price and a title.","task":"coding","complexity":"basic","group":"g-021"}
+{"id":"pr-166","prompt":"Explain the combined effect of shoreline shape and the sun and moon on local tides.","task":"knowledge","complexity":"advanced","group":"g-070"}
+{"id":"pr-049","prompt":"Write a short thank you note after an interview.","task":"writing","complexity":"basic","group":"g-049"}
+{"id":"pr-044","prompt":"Find a counterexample to greedy coin change with denominations 1, 3 and 4 and justify optimality.","task":"reasoning","complexity":"advanced","group":"g-044"}
+{"id":"pr-123","prompt":"I need TS code for cancellable async jobs with a fixed worker limit.","task":"coding","complexity":"advanced","group":"g-027"}
+{"id":"pr-179","prompt":"5 out of 8 seats taken. Vacancies?","task":"reasoning","complexity":"basic","group":"g-083"}
+{"id":"pr-021","prompt":"Create a TypeScript type for a book with title and price.","task":"coding","complexity":"basic","group":"g-021"}
+{"id":"pr-158","prompt":"Teach recursion in a written lesson using an analogy, a worked example and a quiz with solutions.","task":"writing","complexity":"advanced","group":"g-062"}
+{"id":"pr-131","prompt":"All roses are flowers. Does a rose count as a flower?","task":"reasoning","complexity":"basic","group":"g-035"}
+{"id":"pr-001","prompt":"What is a linked list?","task":"knowledge","complexity":"basic","group":"g-001"}
+{"id":"pr-180","prompt":"Is 120 divisible by two?","task":"reasoning","complexity":"basic","group":"g-084"}
+{"id":"pr-115","prompt":"Python syntax for adding one item at the end of a list?","task":"coding","complexity":"basic","group":"g-019"}
+{"id":"pr-079","prompt":"Implement a thread safe bounded queue with blocking reads and writes.","task":"coding","complexity":"advanced","group":"g-079"}
+{"id":"pr-141","prompt":"Only queue lengths and durations are available. Diagnose pool exhaustion versus slow database queries.","task":"reasoning","complexity":"advanced","group":"g-045"}
+{"id":"pr-164","prompt":"Full form of JSON please","task":"knowledge","complexity":"basic","group":"g-068"}
+{"id":"pr-018","prompt":"Write SQL to find orders above 500 rupees.","task":"coding","complexity":"basic","group":"g-018"}
+{"id":"pr-093","prompt":"Compose a sonnet on monsoon rain with a turn after line eight and an ABAB CDCD EFEF GG scheme.","task":"writing","complexity":"advanced","group":"g-093"}
+{"id":"pr-125","prompt":"Write transaction code to reserve seats safely under concurrent bookings and retries.","task":"coding","complexity":"advanced","group":"g-029"}
+{"id":"pr-070","prompt":"How do tides vary with lunar phase and coastal geography?","task":"knowledge","complexity":"advanced","group":"g-070"}
+{"id":"pr-089","prompt":"Give a slogan for a tea shop.","task":"writing","complexity":"basic","group":"g-089"}
+{"id":"pr-003","prompt":"What does HTTP 404 mean?","task":"knowledge","complexity":"basic","group":"g-003"}
+{"id":"pr-020","prompt":"Fix this JS condition so it compares values: if (count = 3) return true","task":"coding","complexity":"basic","group":"g-020"}
+{"id":"pr-037","prompt":"A notebook costs 40 rupees. What do three cost?","task":"reasoning","complexity":"basic","group":"g-037"}
+{"id":"pr-025","prompt":"Implement an O(n) sliding window maximum in C++ and test duplicate values.","task":"coding","complexity":"advanced","group":"g-025"}
+{"id":"pr-188","prompt":"How do I greet someone in Hindi in the morning? Translate good morning.","task":"writing","complexity":"basic","group":"g-092"}
+{"id":"pr-175","prompt":"Need producer consumer queue code with a size cap and blocking when empty or full.","task":"coding","complexity":"advanced","group":"g-079"}
+{"id":"pr-050","prompt":"Make this polite: Send me the report now.","task":"writing","complexity":"basic","group":"g-050"}
+{"id":"pr-142","prompt":"How could we isolate batching and cache effects on tail latency at the 95th percentile?","task":"reasoning","complexity":"advanced","group":"g-046"}
+{"id":"pr-043","prompt":"A model costs half as much but fails 30 percent of the time. When does retrying with a stronger model save money? Derive the condition.","task":"reasoning","complexity":"advanced","group":"g-043"}
+{"id":"pr-181","prompt":"Why must every connected acyclic graph on n nodes have exactly n-1 edges? Prove it.","task":"reasoning","complexity":"advanced","group":"g-085"}
+{"id":"pr-002","prompt":"Explain a foreign key in simple words.","task":"knowledge","complexity":"basic","group":"g-002"}
+{"id":"pr-094","prompt":"Draft a workshop agenda with timed exercises, learning goals and a feedback form for a two hour Git class.","task":"writing","complexity":"advanced","group":"g-094"}
+{"id":"pr-185","prompt":"Short tagline for my chai stall please","task":"writing","complexity":"basic","group":"g-089"}
+{"id":"pr-157","prompt":"Pitch a college book swap including project milestones, risks and an email to attract volunteers.","task":"writing","complexity":"advanced","group":"g-061"}
+{"id":"pr-108","prompt":"What changes when attention loses position signals or uses a causal mask?","task":"knowledge","complexity":"advanced","group":"g-012"}
+{"id":"pr-172","prompt":"How many lines in notes.txt? Give the shell command.","task":"coding","complexity":"basic","group":"g-076"}
+{"id":"pr-114","prompt":"SQL please, only show orders costing more than Rs 500.","task":"coding","complexity":"basic","group":"g-018"}
+{"id":"pr-098","prompt":"What's a foreign key for in SQL?","task":"knowledge","complexity":"basic","group":"g-002"}
+{"id":"pr-103","prompt":"Expand the abbreviation CPU.","task":"knowledge","complexity":"basic","group":"g-007"}
+{"id":"pr-004","prompt":"Tell me why leaves look green.","task":"knowledge","complexity":"basic","group":"g-004"}
+{"id":"pr-085","prompt":"Prove that a tree with n vertices has n minus one edges.","task":"reasoning","complexity":"advanced","group":"g-085"}
+{"id":"pr-073","prompt":"Sort an array of numbers ascending in JS.","task":"coding","complexity":"basic","group":"g-073"}
+{"id":"pr-169","prompt":"JS one liner for numeric sort smallest first?","task":"coding","complexity":"basic","group":"g-073"}
+{"id":"pr-107","prompt":"Describe what happens from resolving a hostname to completing TLS before HTML arrives.","task":"knowledge","complexity":"advanced","group":"g-011"}
+{"id":"pr-060","prompt":"Write a three scene story about a missed train where the ending changes the meaning of the opening line.","task":"writing","complexity":"advanced","group":"g-060"}
+{"id":"pr-119","prompt":"In Java loop over the array and add only even numbers.","task":"coding","complexity":"basic","group":"g-023"}
+{"id":"pr-190","prompt":"Prepare a 120 minute Git workshop handout with objectives, activity durations and evaluation questions.","task":"writing","complexity":"advanced","group":"g-094"}
+{"id":"pr-139","prompt":"The cheap model costs half and fails 3 times in 10. Derive when paying for a stronger retry beats going straight to it.","task":"reasoning","complexity":"advanced","group":"g-043"}
+{"id":"pr-029","prompt":"Implement a booking transaction that handles simultaneous seat requests and duplicate retries.","task":"coding","complexity":"advanced","group":"g-029"}
+{"id":"pr-140","prompt":"Show with proof how greedy change fails for coins of 1, 3 and 4.","task":"reasoning","complexity":"advanced","group":"g-044"}
+{"id":"pr-045","prompt":"How would you distinguish a slow database from a saturated connection pool using only timings and queue depths?","task":"reasoning","complexity":"advanced","group":"g-045"}
+{"id":"pr-095","prompt":"Write a museum tour script for kids linking three inventions with a recurring question and an interactive ending.","task":"writing","complexity":"advanced","group":"g-095"}
+{"id":"pr-124","prompt":"Implement least recently used eviction with O(1) reads and writes and explain it.","task":"coding","complexity":"advanced","group":"g-028"}
+{"id":"pr-133","prompt":"Three notebooks at Rs 40 each cost how much?","task":"reasoning","complexity":"basic","group":"g-037"}
+{"id":"pr-076","prompt":"Write a bash command that counts lines in notes.txt.","task":"coding","complexity":"basic","group":"g-076"}
+{"id":"pr-186","prompt":"Make this passive: Riya wrote the letter.","task":"writing","complexity":"basic","group":"g-090"}
+{"id":"pr-097","prompt":"How are nodes arranged in a linked list?","task":"knowledge","complexity":"basic","group":"g-001"}
+{"id":"pr-056","prompt":"Summarize this in five words: The release was delayed because the tests failed.","task":"writing","complexity":"basic","group":"g-056"}
+{"id":"pr-038","prompt":"Does 15 belong between 8 and 12?","task":"reasoning","complexity":"basic","group":"g-038"}
+{"id":"pr-159","prompt":"Argue for remote internships in a speech. Rebut two objections then concede one point at the end.","task":"writing","complexity":"advanced","group":"g-063"}
+{"id":"pr-183","prompt":"How should intermittently connected stores receive order changes? Compare webhook retries with polling and recommend one.","task":"reasoning","complexity":"advanced","group":"g-087"}
+{"id":"pr-137","prompt":"Derive the cycle entry trick where you restart one pointer from the list head.","task":"reasoning","complexity":"advanced","group":"g-041"}
+{"id":"pr-116","prompt":"Correct the equality test in JS: if(count=3) return true","task":"coding","complexity":"basic","group":"g-020"}
+{"id":"pr-146","prompt":"Rephrase nicely: give me the report immediately.","task":"writing","complexity":"basic","group":"g-050"}
+{"id":"pr-028","prompt":"Code an LRU cache with constant time get and put and explain eviction.","task":"coding","complexity":"advanced","group":"g-028"}
+{"id":"pr-061","prompt":"Draft a project proposal for a campus book exchange with milestones, risks and a volunteer recruitment email.","task":"writing","complexity":"advanced","group":"g-061"}
+{"id":"pr-078","prompt":"Write a CSV parser handling escaped quotes and embedded newlines without libraries.","task":"coding","complexity":"advanced","group":"g-078"}
+{"id":"pr-041","prompt":"Prove why resetting one pointer to the head finds the start of a linked list cycle.","task":"reasoning","complexity":"advanced","group":"g-041"}
+{"id":"pr-016","prompt":"How do compilers turn recursive calls into stack frames and when can frames be reused?","task":"knowledge","complexity":"advanced","group":"g-016"}
+{"id":"pr-121","prompt":"Sliding window max in cpp in linear time with tests for ties please.","task":"coding","complexity":"advanced","group":"g-025"}
+{"id":"pr-122","prompt":"Find each buyer's longest run of daily purchases using Postgres SQL.","task":"coding","complexity":"advanced","group":"g-026"}
+{"id":"pr-148","prompt":"Fix this sentence for me: She go to college daily.","task":"writing","complexity":"basic","group":"g-052"}
+{"id":"pr-152","prompt":"Tests failed so release was delayed. Condense to five words.","task":"writing","complexity":"basic","group":"g-056"}
+{"id":"pr-063","prompt":"Prepare a debate speech defending remote internships, address two objections and close with a concession.","task":"writing","complexity":"advanced","group":"g-063"}
+{"id":"pr-167","prompt":"Describe how bypass paths and pipeline pauses resolve instruction dependencies.","task":"knowledge","complexity":"advanced","group":"g-071"}
+{"id":"pr-071","prompt":"How do CPU pipelines handle data hazards through forwarding and stalls?","task":"knowledge","complexity":"advanced","group":"g-071"}
+{"id":"pr-100","prompt":"Why do most plant leaves appear green?","task":"knowledge","complexity":"basic","group":"g-004"}
+{"id":"pr-046","prompt":"Plan an experiment to separate the effects of caching and batching on p95 latency.","task":"reasoning","complexity":"advanced","group":"g-046"}
+{"id":"pr-189","prompt":"Write fourteen lines on the monsoon using alternating rhymes in three quatrains and a closing couplet. Shift tone after eight lines.","task":"writing","complexity":"advanced","group":"g-093"}
+{"id":"pr-151","prompt":"How do I say I will call tomorrow in Marathi?","task":"writing","complexity":"basic","group":"g-055"}
+{"id":"pr-007","prompt":"What does CPU stand for?","task":"knowledge","complexity":"basic","group":"g-007"}
+{"id":"pr-081","prompt":"If today is Monday what day comes next?","task":"reasoning","complexity":"basic","group":"g-081"}
+{"id":"pr-129","prompt":"37 minutes gone in a 90 minute exam. Time remaining?","task":"reasoning","complexity":"basic","group":"g-033"}
+{"id":"pr-052","prompt":"Correct the grammar in 'She go to college daily'.","task":"writing","complexity":"basic","group":"g-052"}
+{"id":"pr-027","prompt":"Build an async worker pool in TypeScript with cancellation and a concurrency cap.","task":"coding","complexity":"advanced","group":"g-027"}
+{"id":"pr-023","prompt":"Write a loop to sum even array elements in Java.","task":"coding","complexity":"basic","group":"g-023"}
+{"id":"pr-174","prompt":"Parse multiline quoted CSV fields and doubled quotes in code from scratch.","task":"coding","complexity":"advanced","group":"g-078"}
+{"id":"pr-135","prompt":"Add 12 minutes to 10:05.","task":"reasoning","complexity":"basic","group":"g-039"}
+{"id":"pr-105","prompt":"Use doctors on call to illustrate write skew under snapshot isolation.","task":"knowledge","complexity":"advanced","group":"g-009"}
+{"id":"pr-177","prompt":"What day follows Monday?","task":"reasoning","complexity":"basic","group":"g-081"}
+{"id":"pr-134","prompt":"Is 15 inside the interval from 8 to 12?","task":"reasoning","complexity":"basic","group":"g-038"}
+{"id":"pr-006","prompt":"Define a cache hit.","task":"knowledge","complexity":"basic","group":"g-006"}
+{"id":"pr-055","prompt":"Translate 'I will call tomorrow' into Marathi.","task":"writing","complexity":"basic","group":"g-055"}
+{"id":"pr-011","prompt":"Walk me through DNS resolution and TLS setup before a browser receives HTML.","task":"knowledge","complexity":"advanced","group":"g-011"}
+{"id":"pr-033","prompt":"How many minutes are left in a 90 minute test after 37 minutes?","task":"reasoning","complexity":"basic","group":"g-033"}
+{"id":"pr-156","prompt":"Tell a missed train story in three scenes with a twist that reframes the start.","task":"writing","complexity":"advanced","group":"g-060"}
+{"id":"pr-019","prompt":"How do I append a value to a Python list? Show code.","task":"coding","complexity":"basic","group":"g-019"}
+{"id":"pr-110","prompt":"How does replaying a write ahead log restore committed updates after a crash?","task":"knowledge","complexity":"advanced","group":"g-014"}
+{"id":"pr-126","prompt":"In Python combine intervals that overlap and track which IDs formed each result.","task":"coding","complexity":"advanced","group":"g-030"}
+{"id":"pr-062","prompt":"Write a tutorial on recursion for beginners with an analogy, a worked example and a quiz with answers.","task":"writing","complexity":"advanced","group":"g-062"}
+{"id":"pr-086","prompt":"With two eggs and 100 floors derive the optimal worst case number of drops.","task":"reasoning","complexity":"advanced","group":"g-086"}
+{"id":"pr-102","prompt":"When do we call a cache lookup a hit?","task":"knowledge","complexity":"basic","group":"g-006"}
+{"id":"pr-039","prompt":"A request starts at 10:05 and takes 12 minutes. When does it finish?","task":"reasoning","complexity":"basic","group":"g-039"}

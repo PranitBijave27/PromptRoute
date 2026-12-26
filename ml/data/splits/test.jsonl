@@ -1,0 +1,32 @@
+{"id":"pr-059","prompt":"Create a mock interview dialogue that starts with binary search and ends with three follow-up questions about edge cases.","task":"writing","complexity":"advanced","group":"g-059"}
+{"id":"pr-031","prompt":"Fix this race in Node with code. Two callers both see a cache miss and issue duplicate model calls.","task":"coding","complexity":"advanced","group":"g-031"}
+{"id":"pr-067","prompt":"What is an adjective?","task":"knowledge","complexity":"basic","group":"g-067"}
+{"id":"pr-184","prompt":"Two fair coin flips include a head. Explain the conditional probability both are heads using the sample space.","task":"reasoning","complexity":"advanced","group":"g-088"}
+{"id":"pr-040","prompt":"What is the next term if each number doubles after 3, 6, 12?","task":"reasoning","complexity":"basic","group":"g-040"}
+{"id":"pr-088","prompt":"Derive the chance of two heads given at least one head in two fair tosses. Why does the condition matter?","task":"reasoning","complexity":"advanced","group":"g-088"}
+{"id":"pr-147","prompt":"Name my article about getting started with SQL.","task":"writing","complexity":"basic","group":"g-051"}
+{"id":"pr-120","prompt":"One git command to start working on a new branch?","task":"coding","complexity":"basic","group":"g-024"}
+{"id":"pr-069","prompt":"How does a garbage collector handle cycles and references between generations?","task":"knowledge","complexity":"advanced","group":"g-069"}
+{"id":"pr-106","prompt":"On a page fault how do the TLB and virtual memory mappings interact?","task":"knowledge","complexity":"advanced","group":"g-010"}
+{"id":"pr-136","prompt":"3, 6, 12, then what if we double each term?","task":"reasoning","complexity":"basic","group":"g-040"}
+{"id":"pr-127","prompt":"Two requests miss the same cache entry. Show Node code to prevent duplicate upstream calls.","task":"coding","complexity":"advanced","group":"g-031"}
+{"id":"pr-010","prompt":"How do virtual memory, page tables and the TLB work together on a page fault?","task":"knowledge","complexity":"advanced","group":"g-010"}
+{"id":"pr-065","prompt":"What is a database index?","task":"knowledge","complexity":"basic","group":"g-065"}
+{"id":"pr-042","prompt":"Design a ticket reservation system that prevents double bookings during retries and payment delays.","task":"reasoning","complexity":"advanced","group":"g-042"}
+{"id":"pr-024","prompt":"Show the Git command to create and switch to a new branch.","task":"coding","complexity":"basic","group":"g-024"}
+{"id":"pr-155","prompt":"Script a binary search interview ending in three questions on boundary cases.","task":"writing","complexity":"advanced","group":"g-059"}
+{"id":"pr-053","prompt":"Turn 'the server is down' into a professional status update.","task":"writing","complexity":"basic","group":"g-053"}
+{"id":"pr-138","prompt":"How would you avoid duplicate seat sales when payments are late and clients retry? Sketch the architecture.","task":"reasoning","complexity":"advanced","group":"g-042"}
+{"id":"pr-149","prompt":"Make 'server down' suitable for a service status page.","task":"writing","complexity":"basic","group":"g-053"}
+{"id":"pr-165","prompt":"Explain generational garbage collection with reference cycles and cross generation pointers.","task":"knowledge","complexity":"advanced","group":"g-069"}
+{"id":"pr-022","prompt":"Give me an Express route that returns the current time.","task":"coding","complexity":"basic","group":"g-022"}
+{"id":"pr-034","prompt":"A queue receives A then B then C. Who leaves first?","task":"reasoning","complexity":"basic","group":"g-034"}
+{"id":"pr-058","prompt":"Write two versions of a cache migration announcement, one for engineers and one for customers. Mention a five minute read only window in both.","task":"writing","complexity":"advanced","group":"g-058"}
+{"id":"pr-161","prompt":"What do people mean by an index in a database?","task":"knowledge","complexity":"basic","group":"g-065"}
+{"id":"pr-163","prompt":"In grammar what does an adjective do?","task":"knowledge","complexity":"basic","group":"g-067"}
+{"id":"pr-118","prompt":"Make an Express endpoint for the current time.","task":"coding","complexity":"basic","group":"g-022"}
+{"id":"pr-130","prompt":"A, B, C joined a FIFO line in order. Who goes first?","task":"reasoning","complexity":"basic","group":"g-034"}
+{"id":"pr-154","prompt":"Announce a cache move with five minutes of read only access separately to customers and developers.","task":"writing","complexity":"advanced","group":"g-058"}
+{"id":"pr-173","prompt":"Give code to order a dependency graph and return a cycle if impossible.","task":"coding","complexity":"advanced","group":"g-077"}
+{"id":"pr-051","prompt":"Suggest a title for a blog about learning SQL.","task":"writing","complexity":"basic","group":"g-051"}
+{"id":"pr-077","prompt":"Implement topological sort with cycle reporting.","task":"coding","complexity":"advanced","group":"g-077"}
