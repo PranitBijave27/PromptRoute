@@ -2,7 +2,7 @@
 
 PromptRoute is an experimental gateway for choosing an LLM based on what a user asks. A short definition, a C++ implementation and a proof can all mention binary search, yet require different capabilities. This project starts by predicting the **task** and **difficulty** of a prompt.
 
-**Current release — Step 3.** Run the classifier locally from Python or call it through an Express API. The trained classification weights are included. After a one-time encoder download, inference runs on CPU without an API key, database or external model request. Model selection and answer generation are future work.
+**Step 4 — Routing preview.** Send a prompt to Express to see which Gemini model the gateway would choose, why, and how much the request might cost. The trained classifier runs locally on CPU after a one-time encoder download. No provider key is required. Text generation is planned for Step 5.
 
 ## Try a prompt
 
@@ -61,6 +61,87 @@ Invoke-RestMethod -Method Post -Uri http://127.0.0.1:3000/api/v1/classify -Conte
 
 These examples were run through both services. See the held-out results below for performance across the evaluation set.
 
+## Preview a model choice
+
+With both services running, try this in a third PowerShell terminal.
+
+```powershell
+$body = @{ prompt = "How many books can fit?" } | ConvertTo-Json
+$route = Invoke-RestMethod -Method Post -Uri http://127.0.0.1:3000/api/v1/route -ContentType "application/json" -Body $body
+$route | ConvertTo-Json -Depth 5
+```
+
+The rules alone selected Flash-Lite for this short question. The classifier labeled it basic reasoning, so the assisted policy selected Flash. No prompt was sent to Gemini. The important fields from this run are shown below.
+
+```json
+{
+  "preview": true,
+  "source": "classifier",
+  "reason": "basic_reasoning",
+  "minimumTier": "standard",
+  "selected": {
+    "model": "gemini-3.6-flash",
+    "tier": "standard",
+    "estimatedUsd": 0.0019245
+  }
+}
+```
+
+The full response includes the prediction, thresholds, rules-only decision, policy version and token assumptions. Try the following cases to see the policy change.
+
+| Input or condition | Selected tier | Reason |
+| --- | --- | --- |
+| What is binary search? | Economy | Basic knowledge |
+| Implement a binary search tree in C++ with insert and delete. | Advanced | Advanced coding |
+| How should I organize data for this project? | Standard | Low task score |
+| Stop Python and ask a simple question | Standard | Classifier unavailable |
+
+### How the policy works
+
+[The router](src/router/policy.ts) starts with a table of minimum capability tiers. These assignments are design assumptions to evaluate with future provider runs.
+
+| Predicted task | Basic | Advanced |
+| --- | --- | --- |
+| Knowledge or writing | Economy | Standard |
+| Coding or reasoning | Standard | Advanced |
+
+- The assisted policy accepts a task score of at least 0.50 and a difficulty score of at least 0.55. These are provisional cutoffs. A low score, timeout, malformed response or classifier outage triggers a standard minimum, raised to advanced for strong rule signals.
+- Independent rules protect against missed technical prompts. Terms such as “implement”, “debug” and “prove”, fenced code or more than 1,000 characters require advanced. Other technical keywords or at least 16 words require standard. Rules can raise the minimum for confident predictions too. They can also overestimate easy prompts.
+- The router picks the lowest estimated price among enabled models meeting the minimum. Set `DISABLED_MODELS` in `.env` to comma-separated model IDs and restart Express to simulate outages. Unknown IDs fail startup. If no eligible model remains the API returns 503 with `NO_ELIGIBLE_MODEL`. Preview availability reflects configuration only.
+
+### Cost assumptions
+
+The [registry](src/router/registry.ts) uses a fixed December 26, 2026 snapshot of [Google's standard paid text prices](https://ai.google.dev/gemini-api/docs/pricing) in USD per million tokens. All three entries are simulation candidates. Confirm pricing, availability and account access before connecting a provider.
+
+| Tier | Candidate model | Input | Output |
+| --- | --- | ---: | ---: |
+| Economy | `gemini-3.1-flash-lite` | $0.25 | $1.50 |
+| Standard | `gemini-3.6-flash` | $0.75 | $3.75 |
+| Advanced | `gemini-3.1-pro-preview` | $2.00 | $12.00 |
+
+Each estimate assumes the UTF-8 byte length divided by four, rounded up, for input tokens and 512 total billable output tokens. The formula is `(inputTokens × inputRate + outputTokens × outputRate) / 1,000,000`. Actual tokenization, thinking tokens and discounts can change the bill. In particular, the Flash rates above reflect the December window. Keep this snapshot for reproducing the benchmark.
+
+## Compare the policies
+
+Start FastAPI and run the following from the project root. This benchmark calls the local classifier and uses the full model registry regardless of the gateway's disabled list.
+
+```powershell
+npm run benchmark -- validation
+npm run benchmark -- test
+```
+
+The benchmark uses the dataset's annotated task and difficulty to look up the target tier in the same policy table. Exact matches measure agreement with that table. They say nothing about which provider would actually give the best answer.
+
+| 32 test prompts, policy preview-v1 | Exact tier | Below target | Above target | Estimated total | Local decision p95 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Rules only | 12 | 18 | 2 | $0.05260 | 0.029 ms |
+| Classifier + rules | 23 | 3 | 6 | $0.08389 | 11.62 ms |
+
+The assisted policy chose a lower tier than intended 15 fewer times. Its estimated total was about 59% higher. It used the classifier directly on 17 prompts and fell back on 15. The sample covers only 16 paired intents. Timing is from one local run after warm-up. The assisted time includes the HTTP call to Python. Neither time includes text generation.
+
+Provider quality, latency and charges are reported as `null` until measurements exist. To compare recorded provider responses, run `npm run benchmark -- test path/to/observations.jsonl`. Supply one JSON object per prompt ID and selected model with fields `id`, `model`, `quality` (0–1 under a consistent rubric), `latencyMs` and `billedUsd`. Include both choices when the policies differ. The script rejects duplicates and missing pairs. Keep private evaluation files outside the repository.
+
+
 ## Request flow
 
 ```mermaid
@@ -75,16 +156,23 @@ flowchart TD
     I[Word count] --> H
     G --> J[Two labels and two scores]
     H --> J
-    J --> B2[Express validates and returns JSON]
+    J --> K{Endpoint}
+    K -->|Classify| L[Return prediction]
+    K -->|Route| M[Apply thresholds and rules]
+    E -->|Route on failure| M
+    M --> N[Choose lowest estimated cost among eligible models]
+    N --> O[Return preview or no eligible model]
 ```
 
 | Method and path | Behavior |
 | --- | --- |
 | `GET /health` | Reports that Express is alive. It does not check Python readiness. |
+| `GET /api/v1/models` | Lists the enabled preview candidates and their pricing snapshot. |
+| `POST /api/v1/route` | Returns the selected model, reason, pricing assumptions and rules-only comparison. |
 | `POST /api/v1/classify` | Accepts one prompt, trims it, calls the local inference service and returns the labels and scores. |
 | `POST /classify` on port 8000 | Internal Python endpoint. Interactive docs are available at [localhost:8000/docs](http://127.0.0.1:8000/docs). |
 
-The gateway accepts 1–4,000 characters after trimming and a maximum JSON body size of 16 KiB. Invalid input returns 400, oversized bodies 413, upstream errors or malformed predictions 502, an unavailable classifier 503 and a five-second upstream timeout 504. Errors contain an `error` code, for example `{"error":"INVALID_PROMPT"}`.
+The gateway accepts 1–4,000 characters after trimming and a maximum JSON body size of 16 KiB. Invalid input returns 400 and oversized bodies return 413. On the classification endpoint, upstream errors return or malformed predictions 502, an unavailable classifier 503 and a five-second upstream timeout 504. Errors contain an `error` code, for example `{"error":"INVALID_PROMPT"}`.
 
 Both services are intended for local use. Keep them bound to loopback while authentication and rate limiting are unfinished. To change the gateway port, copy `.env.example` to `.env` and set `PORT`. Keep Python on port 8000. If the encoder is missing or damaged, rerun `python -m ml.encoder` using the project environment.
 
@@ -146,6 +234,7 @@ When expanding the data, add two phrasings per new intent with unique prompt IDs
 | --- | --- |
 | [src/app.ts](src/app.ts) and [src/server.ts](src/server.ts) | HTTP middleware, routing and startup |
 | [src/classifier.ts](src/classifier.ts) | Input checks, deadline and response validation |
+| [src/router](src/router) and [benchmark.ts](scripts/benchmark.ts) | Model registry, policy, route preview and offline comparison |
 | [scripts](scripts) and [tests](tests) | Corpus checks, deterministic splitting and gateway tests |
 | [ml/encoder.py](ml/encoder.py) | Encoder download, verification, tokenization and pooling |
 | [ml/train.py](ml/train.py) | Training, model selection and evaluation |
@@ -153,7 +242,6 @@ When expanding the data, add two phrasings per new intent with unique prompt IDs
 
 ## Roadmap
 
-- **Step 4 — Route preview.** Compare a rule-based baseline with classifier-assisted choices across a registry of available models. Measure provider quality, cost and latency on the same prompts. Define a safe default for uncertain predictions before enabling automatic selection.
-- **Generation.** Add a mock adapter first, then live model adapters and a chat endpoint with bounded retries, fallback and usage accounting.
+- **Step 5 — Generation.** Add a mock adapter first, then live model adapters and a chat endpoint with bounded retries, fallback and usage accounting.
 - **Gateway controls.** Add project keys, PostgreSQL request records, Redis rate limits, exact caching and duplicate request coalescing. Restrict semantic reuse to approved public FAQs.
 - **Evaluation and deployment.** Build a dashboard for routing decisions and cost, benchmark cold and warm requests, then package and deploy a limited demo.
