@@ -12,7 +12,8 @@
     "test": "node --test tests/*.test.ts",
     "check": "tsc --noEmit && npm test",
     "data": "node scripts/check-data.ts",
-    "split": "node scripts/split.ts"
+    "split": "node scripts/split.ts",
+    "benchmark": "node scripts/benchmark.ts"
   },
   "dependencies": {
     "express": "^5.1.0"
