@@ -1,0 +1,64 @@
+{"id": "pr-054", "prompt": "Give me a one line caption for my graduation photo.", "task": "writing", "complexity": "basic"}
+{"id": "pr-061", "prompt": "Draft a project proposal for a campus book exchange with milestones, risks and a volunteer recruitment email.", "task": "writing", "complexity": "advanced"}
+{"id": "pr-048", "prompt": "Why can accuracy improve while macro F1 falls? Construct a numerical example.", "task": "reasoning", "complexity": "advanced"}
+{"id": "pr-051", "prompt": "Suggest a title for a blog about learning SQL.", "task": "writing", "complexity": "basic"}
+{"id": "pr-063", "prompt": "Prepare a debate speech defending remote internships, address two objections and close with a concession.", "task": "writing", "complexity": "advanced"}
+{"id": "pr-044", "prompt": "Find a counterexample to greedy coin change with denominations 1, 3 and 4 and justify optimality.", "task": "reasoning", "complexity": "advanced"}
+{"id": "pr-007", "prompt": "What does CPU stand for?", "task": "knowledge", "complexity": "basic"}
+{"id": "pr-039", "prompt": "A request starts at 10:05 and takes 12 minutes. When does it finish?", "task": "reasoning", "complexity": "basic"}
+{"id": "pr-030", "prompt": "Write Python to merge overlapping intervals while preserving original source IDs.", "task": "coding", "complexity": "advanced"}
+{"id": "pr-014", "prompt": "Explain how a database recovers committed changes after a crash using its write ahead log.", "task": "knowledge", "complexity": "advanced"}
+{"id": "pr-055", "prompt": "Translate 'I will call tomorrow' into Marathi.", "task": "writing", "complexity": "basic"}
+{"id": "pr-047", "prompt": "Two tasks take 3 and 5 hours and can run together. A third takes 2 hours after both finish. Compare one and two worker schedules and prove the minimum time.", "task": "reasoning", "complexity": "advanced"}
+{"id": "pr-052", "prompt": "Correct the grammar in 'She go to college daily'.", "task": "writing", "complexity": "basic"}
+{"id": "pr-064", "prompt": "Create a README for an offline notes app with setup, a sample workflow and troubleshooting for failed sync.", "task": "writing", "complexity": "advanced"}
+{"id": "pr-050", "prompt": "Make this polite: Send me the report now.", "task": "writing", "complexity": "basic"}
+{"id": "pr-015", "prompt": "Describe the roles of quorum and leader election during a network partition.", "task": "knowledge", "complexity": "advanced"}
+{"id": "pr-043", "prompt": "A model costs half as much but fails 30 percent of the time. When does retrying with a stronger model save money? Derive the condition.", "task": "reasoning", "complexity": "advanced"}
+{"id": "pr-003", "prompt": "What does HTTP 404 mean?", "task": "knowledge", "complexity": "basic"}
+{"id": "pr-025", "prompt": "Implement an O(n) sliding window maximum in C++ and test duplicate values.", "task": "coding", "complexity": "advanced"}
+{"id": "pr-002", "prompt": "Explain a foreign key in simple words.", "task": "knowledge", "complexity": "basic"}
+{"id": "pr-010", "prompt": "How do virtual memory, page tables and the TLB work together on a page fault?", "task": "knowledge", "complexity": "advanced"}
+{"id": "pr-060", "prompt": "Write a three scene story about a missed train where the ending changes the meaning of the opening line.", "task": "writing", "complexity": "advanced"}
+{"id": "pr-038", "prompt": "Does 15 belong between 8 and 12?", "task": "reasoning", "complexity": "basic"}
+{"id": "pr-046", "prompt": "Plan an experiment to separate the effects of caching and batching on p95 latency.", "task": "reasoning", "complexity": "advanced"}
+{"id": "pr-033", "prompt": "How many minutes are left in a 90 minute test after 37 minutes?", "task": "reasoning", "complexity": "basic"}
+{"id": "pr-036", "prompt": "Which takes longer, 0.8 seconds or 750 milliseconds?", "task": "reasoning", "complexity": "basic"}
+{"id": "pr-008", "prompt": "Give me a real life example of a queue.", "task": "knowledge", "complexity": "basic"}
+{"id": "pr-021", "prompt": "Create a TypeScript type for a book with title and price.", "task": "coding", "complexity": "basic"}
+{"id": "pr-034", "prompt": "A queue receives A then B then C. Who leaves first?", "task": "reasoning", "complexity": "basic"}
+{"id": "pr-011", "prompt": "Walk me through DNS resolution and TLS setup before a browser receives HTML.", "task": "knowledge", "complexity": "advanced"}
+{"id": "pr-020", "prompt": "Fix this JS condition so it compares values: if (count = 3) return true", "task": "coding", "complexity": "basic"}
+{"id": "pr-009", "prompt": "Explain how snapshot isolation permits write skew using a hospital shift example.", "task": "knowledge", "complexity": "advanced"}
+{"id": "pr-056", "prompt": "Summarize this in five words: The release was delayed because the tests failed.", "task": "writing", "complexity": "basic"}
+{"id": "pr-031", "prompt": "Fix this race in Node with code. Two callers both see a cache miss and issue duplicate model calls.", "task": "coding", "complexity": "advanced"}
+{"id": "pr-001", "prompt": "What is a linked list?", "task": "knowledge", "complexity": "basic"}
+{"id": "pr-023", "prompt": "Write a loop to sum even array elements in Java.", "task": "coding", "complexity": "basic"}
+{"id": "pr-029", "prompt": "Implement a booking transaction that handles simultaneous seat requests and duplicate retries.", "task": "coding", "complexity": "advanced"}
+{"id": "pr-004", "prompt": "Tell me why leaves look green.", "task": "knowledge", "complexity": "basic"}
+{"id": "pr-027", "prompt": "Build an async worker pool in TypeScript with cancellation and a concurrency cap.", "task": "coding", "complexity": "advanced"}
+{"id": "pr-028", "prompt": "Code an LRU cache with constant time get and put and explain eviction.", "task": "coding", "complexity": "advanced"}
+{"id": "pr-040", "prompt": "What is the next term if each number doubles after 3, 6, 12?", "task": "reasoning", "complexity": "basic"}
+{"id": "pr-006", "prompt": "Define a cache hit.", "task": "knowledge", "complexity": "basic"}
+{"id": "pr-042", "prompt": "Design a ticket reservation system that prevents double bookings during retries and payment delays.", "task": "reasoning", "complexity": "advanced"}
+{"id": "pr-037", "prompt": "A notebook costs 40 rupees. What do three cost?", "task": "reasoning", "complexity": "basic"}
+{"id": "pr-041", "prompt": "Prove why resetting one pointer to the head finds the start of a linked list cycle.", "task": "reasoning", "complexity": "advanced"}
+{"id": "pr-058", "prompt": "Write two versions of a cache migration announcement, one for engineers and one for customers. Mention a five minute read only window in both.", "task": "writing", "complexity": "advanced"}
+{"id": "pr-032", "prompt": "Implement a trie supporting insertion, deletion and prefix counts when words repeat.", "task": "coding", "complexity": "advanced"}
+{"id": "pr-049", "prompt": "Write a short thank you note after an interview.", "task": "writing", "complexity": "basic"}
+{"id": "pr-016", "prompt": "How do compilers turn recursive calls into stack frames and when can frames be reused?", "task": "knowledge", "complexity": "advanced"}
+{"id": "pr-012", "prompt": "Explain why attention needs positional information and how a mask affects decoding.", "task": "knowledge", "complexity": "advanced"}
+{"id": "pr-026", "prompt": "Write a PostgreSQL query to find each customer's longest streak of consecutive purchase days.", "task": "coding", "complexity": "advanced"}
+{"id": "pr-024", "prompt": "Show the Git command to create and switch to a new branch.", "task": "coding", "complexity": "basic"}
+{"id": "pr-057", "prompt": "Draft an incident report for a 20 minute outage caused by a bad release. Include a timeline, impact and follow-up actions without inventing user counts.", "task": "writing", "complexity": "advanced"}
+{"id": "pr-022", "prompt": "Give me an Express route that returns the current time.", "task": "coding", "complexity": "basic"}
+{"id": "pr-035", "prompt": "If all roses are flowers and this is a rose, is it a flower?", "task": "reasoning", "complexity": "basic"}
+{"id": "pr-053", "prompt": "Turn 'the server is down' into a professional status update.", "task": "writing", "complexity": "basic"}
+{"id": "pr-017", "prompt": "C++ function to reverse a string please.", "task": "coding", "complexity": "basic"}
+{"id": "pr-059", "prompt": "Create a mock interview dialogue that starts with binary search and ends with three follow-up questions about edge cases.", "task": "writing", "complexity": "advanced"}
+{"id": "pr-005", "prompt": "What is an API gateway?", "task": "knowledge", "complexity": "basic"}
+{"id": "pr-013", "prompt": "How does gradient descent interact with momentum near a narrow valley?", "task": "knowledge", "complexity": "advanced"}
+{"id": "pr-019", "prompt": "How do I append a value to a Python list? Show code.", "task": "coding", "complexity": "basic"}
+{"id": "pr-018", "prompt": "Write SQL to find orders above 500 rupees.", "task": "coding", "complexity": "basic"}
+{"id": "pr-045", "prompt": "How would you distinguish a slow database from a saturated connection pool using only timings and queue depths?", "task": "reasoning", "complexity": "advanced"}
+{"id": "pr-062", "prompt": "Write a tutorial on recursion for beginners with an analogy, a worked example and a quiz with answers.", "task": "writing", "complexity": "advanced"}
